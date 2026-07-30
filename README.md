@@ -7,30 +7,30 @@ Creative mind | Student Developer. Fascinated by software and constantly levelin
 
 ### 👨‍💻 About Me
 
-* 🎓 Web Developer Student passionate about creating functional and interactive web applications.
-* 🚀 Actively mastering the **MERN Stack** to become a proficient Full Stack Developer.
-* ⚡ Constantly upgrading my skills through hands-on practice and building real-world projects.
+- 🎓 Web Developer Student passionate about creating functional and interactive web applications.
+- 🚀 Actively mastering the **MERN Stack** to become a proficient Full Stack Developer.
+- ⚡ Constantly upgrading my skills through hands-on practice and building real-world projects.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Frontend & Core Skills**  
-![Frontend Stack](https://skillicons.dev/icons?i=html,css,bootstrap,js&theme=dracula)
+**Frontend & Core Skills**
+![Frontend Stack](https://skillicons.dev/icons?i=html,css,bootstrap,js&theme=dark)
 
-**Currently Learning (MERN Stack)**  
-![Currently Learning](https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dracula)
+**Currently Learning (MERN Stack)**
+![Currently Learning](https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark)
 
-**Tools & Development**  
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dracula)
+**Tools & Development**
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)
 
 ---
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahzaibhassan0436&show_icons=true&theme=dracula&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahzaibhassan0436&show_icons=true&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=shahzaibhassan0436&theme=dracula&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=shahzaibhassan0436&theme=tokyonight&hide_border=true)
 
 ---
 
