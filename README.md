@@ -1,3 +1,5 @@
+<div align="left">
+
 # Hi 👋, I'm Shahzaib Hassan
 ### Web Developer Student | MERN Stack Learner
 
@@ -15,26 +17,19 @@ Creative mind | Student Developer. Fascinated by software and constantly levelin
 
 ### 🛠️ Tech Stack & Tools
 
-**Frontend & Core Skills**
+**Frontend & Core Skills**  
 ![Frontend Stack](https://skillicons.dev/icons?i=html,css,bootstrap,js&theme=dark)
 
-**Currently Learning (MERN Stack)**
+**Currently Learning (MERN Stack)**  
 ![Currently Learning](https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark)
 
-**Tools & Development**
+**Tools & Development**  
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)
-
----
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahzaibhassan0436&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=shahzaibhassan0436&theme=tokyonight&hide_border=true)
 
 ---
 
 ### 📫 Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahzaibdiraj480@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahzaib-mehr)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahzaibdiraj480@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahzaib-mehr)
+
+</div>
