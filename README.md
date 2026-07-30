@@ -1,32 +1,26 @@
-<div align="left">
+<div align="center">
 
-# Hi 👋, I'm Shahzaib Hassan
-### Web Developer Student
+  <!-- Waving Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=Shahzaib%20Hassan&fontSize=42&fontColor=58a6ff&animation=twinkling" width="100%" alt="Header Banner" />
 
-Creative mind | Student Developer. Fascinated by software and constantly leveling up my skills by building things that matter. The learning never stops.
+  <!-- Animated Typing Effect -->
+  <a href="https://github.com/shahzaibhassan0436">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vcenter=true&width=600&lines=Web+Developer+Student;Passionate+About+Modern+Web+Apps;Building+Things+That+Matter" alt="Typing SVG" />
+  </a>
 
----
-
-### 👨‍💻 About Me
-
-- 🎓 **Web Developer Student** passionate about creating functional and interactive web applications.
-- 🚀 Actively mastering full-stack web development to build modern digital solutions.
-- ⚡ Constantly upgrading my skills through hands-on practice and building real-world projects.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend & Core Skills** | ![Frontend](https://skillicons.dev/icons?i=html,css,bootstrap,js&theme=dark) |
-| **Currently Learning** | ![Learning](https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark) |
-| **Tools & Environment** | ![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark) |
-
----
-
-### 📫 Let's Connect
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahzaibdiraj480@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahzaib-mehr)
+  <p><i>"Fascinated by software, driven by curiosity, leveling up every single day."</i></p>
 
 </div>
+
+---
+
+### ⚡ Quick Overview
+
+```javascript
+const shahzaib = {
+    role: "Web Developer Student",
+    coreSkills: ["JavaScript (ES6+)", "HTML5", "CSS3", "Bootstrap"],
+    currentlyLearning: ["React", "Node.js", "Express.js", "MongoDB"],
+    tools: ["Git", "GitHub", "VS Code", "Postman"],
+    goal: "Building scalable, real-world web applications 🚀"
+};
