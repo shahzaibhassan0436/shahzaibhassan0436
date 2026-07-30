@@ -16,7 +16,7 @@ Creative mind | Student Developer. Fascinated by software and constantly levelin
 ### 🛠️ Tech Stack & Tools
 
 **Frontend & Core Skills**  
-![Frontend Stack](https://skillicons.dev/icons?i=html,css,bootstrap,js&theme=dark)
+![Frontend Stack](https://skillicons.dev/icons?i=html,css,bootstrap,js,ts&theme=dark)
 
 **Currently Learning**  
 ![Currently Learning](https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark)
