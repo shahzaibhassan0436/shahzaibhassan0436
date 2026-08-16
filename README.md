@@ -26,13 +26,6 @@ Creative mind | Student Developer. Fascinated by software and constantly levelin
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahzaib-h-dev&show_icons=true&theme=dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=shahzaib-h-dev&theme=dark&hide_border=true)
-
----
 
 ### 📫 Let's Connect
 
